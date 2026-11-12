@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05040a">
+  <title>Galaxy Animation</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="universe" aria-label="Animated spiral galaxy">
+    <canvas class="webgl" id="galaxy" aria-label="A rotating spiral galaxy made of stars"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="hud">
+      <span class="status"><i></i> DEEP SPACE / LIVE SIMULATION</span>
+      <span class="hint">MOVE POINTER TO DISTORT THE STARS</span>
+    </div>
+    <div class="controls">
+      <button id="pauseButton" type="button" aria-pressed="false">Ⅱ <span>Pause</span></button>
+      <button id="burstButton" type="button">✦ <span>Supernova</span></button>
+      <label class="speed-control">SPEED <input id="speed" type="range" min="0" max="2" step="0.05" value="0.75"></label>
+    </div>
+    <div class="signature">GALAXY <span>01</span></div>
+  </main>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
